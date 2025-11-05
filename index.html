@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Data Analyst Portfolio — Your Name</title>
+    <meta name="description" content="Portfolio of a Data Analyst: projects, skills, and contact information." />
+
+    <!-- Fonts & Icons from trusted sources -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Fira+Mono:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-8vB1xYw8wT8g2Qk1qK1t8R6m9zS2o6gk7kqk7yYF0z0rVn9q9k8qYk1Qy0JvQv5O8Vt1E1Lw7A1mM0rJ5bVxFg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <span class="logo" aria-hidden="true">📊</span>
+          <a href="#" class="brand-name">Your Name</a>
+          <span class="role">Data Analyst</span>
+        </div>
+        <nav aria-label="Primary" class="site-nav">
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section id="about" class="section">
+        <div class="container">
+          <h1>Hi, I’m Your Name.</h1>
+          <p class="lead">
+            I analyze data to uncover insights and support decision-making. I specialize in SQL, Python, Excel, and data visualization tools like Power BI and Tableau.
+          </p>
+          <ul class="quick-stats" aria-label="Core skills">
+            <li><i class="fa-solid fa-database"></i> SQL</li>
+            <li><i class="fa-brands fa-python"></i> Python</li>
+            <li><i class="fa-solid fa-chart-simple"></i> Power BI / Tableau</li>
+            <li><i class="fa-solid fa-file-excel"></i> Excel</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="projects" class="section alt">
+        <div class="container">
+          <h2>Projects</h2>
+          <div class="projects-grid">
+            <article class="project-card">
+              <header>
+                <h3>Sales Performance Dashboard</h3>
+                <p class="meta">Power BI · DAX · Data Modeling</p>
+              </header>
+              <p>
+                An interactive dashboard analyzing regional sales trends, seasonality, and product performance. Improved reporting time by 60%.
+              </p>
+              <ul class="tags">
+                <li>Power BI</li>
+                <li>DAX</li>
+                <li>ETL</li>
+              </ul>
+              <div class="links">
+                <a href="#" target="_blank" rel="noopener" class="btn btn-ghost"><i class="fa-solid fa-up-right-from-square"></i> Live</a>
+                <a href="#" target="_blank" rel="noopener" class="btn"><i class="fa-brands fa-github"></i> Repo</a>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <header>
+                <h3>Customer Churn Analysis</h3>
+                <p class="meta">Python · Pandas · scikit-learn</p>
+              </header>
+              <p>
+                Built a predictive model to identify churn risk and key drivers. Recommended interventions reduced churn by 12% in pilot.
+              </p>
+              <ul class="tags">
+                <li>Python</li>
+                <li>Pandas</li>
+                <li>Logistic Regression</li>
+              </ul>
+              <div class="links">
+                <a href="#" target="_blank" rel="noopener" class="btn btn-ghost"><i class="fa-solid fa-book-open"></i> Report</a>
+                <a href="#" target="_blank" rel="noopener" class="btn"><i class="fa-brands fa-github"></i> Repo</a>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <header>
+                <h3>HR Analytics: Hiring Funnel</h3>
+                <p class="meta">SQL · Tableau · Data Cleaning</p>
+              </header>
+              <p>
+                Analyzed the hiring funnel to reveal bottlenecks and optimize time-to-hire. Delivered a Tableau workbook for HR leadership.
+              </p>
+              <ul class="tags">
+                <li>SQL</li>
+                <li>Tableau</li>
+                <li>Data Viz</li>
+              </ul>
+              <div class="links">
+                <a href="#" target="_blank" rel="noopener" class="btn btn-ghost"><i class="fa-solid fa-up-right-from-square"></i> Viz</a>
+                <a href="#" target="_blank" rel="noopener" class="btn"><i class="fa-brands fa-github"></i> Repo</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="container">
+          <h2>Contact</h2>
+          <p class="lead">Have a project or role in mind? Let’s talk.</p>
+          <form id="contact-form" action="https://formspree.io/f/your-id" method="POST" novalidate>
+            <div class="form-grid">
+              <label>
+                <span>Name</span>
+                <input type="text" name="name" placeholder="Your full name" required />
+              </label>
+              <label>
+                <span>Email</span>
+                <input type="email" name="email" placeholder="you@example.com" required />
+              </label>
+            </div>
+            <label class="block">
+              <span>Message</span>
+              <textarea name="message" rows="6" placeholder="What would you like to discuss?" required></textarea>
+            </label>
+            <div class="actions">
+              <button type="submit" class="btn"><i class="fa-solid fa-paper-plane"></i> Send</button>
+              <p id="form-status" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+          <ul class="social">
+            <li><a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a></li>
+            <li><a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a></li>
+            <li><a href="mailto:you@example.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a></li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <small>© <span id="year"></span> Your Name — Data Analyst</small>
+        <small><a href="#about">Back to top</a></small>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <noscript>JavaScript is disabled; smooth scrolling and form status are limited.</noscript>
+  </body>
+  </html>
+
+
